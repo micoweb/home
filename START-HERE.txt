@@ -1,0 +1,30 @@
+MICOWEB SOLUTIONS — WEBSITE CARDS ADMIN
+
+1. Extract this folder.
+2. Keep your existing Supabase project and configured supabase-config.js.
+3. If the existing database tables and partner access already work, do not rerun SQL.
+4. If this is a fresh database, run supabase/FULL_DATABASE_SETUP.sql, then
+   supabase/PARTNER_ACCESS.sql only if your partner membership is not present.
+5. Serve the folder using VS Code Live Server.
+6. Open admin.html and sign in.
+7. Manage only Services cards, Pricing cards and Portfolio cards.
+8. Open index.html to confirm published cards appear on the main website.
+
+No orders, inventory, delivery, staff, payroll, CRM or quotation modules are included.
+See README.txt for details.
+
+PRICING CATEGORY FILTERS
+------------------------
+When adding a pricing plan, enter its category (for example Web Development,
+Order Management Systems, or Custom Systems). The public pricing section
+automatically creates one filter button per category. There is intentionally
+NO "All Plans" button; the first available category is selected by default.
+For an existing Supabase database, run supabase/ADD_PRICING_CATEGORY.sql once.
+
+IMPORTANT PRICING CATEGORY SETUP
+--------------------------------
+For an existing Supabase database, run supabase/ADD_PRICING_CATEGORY.sql ONCE.
+This adds/backfills the category column. Then open each existing pricing plan in
+the partner portal and set its category to Web Development, Order Management
+Systems, etc. Save and publish. The public page creates one horizontal button
+per category; there is intentionally no All Plans button.

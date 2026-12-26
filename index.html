@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <meta name="theme-color" content="#090711">
+    <meta name="description"
+        content="MICOWEB SOLUTIONS builds digital experiences, business systems and intelligent automation.">
+    <link rel="shortcut icon" href="logo.png" type="image/x-icon">
+    <title>MICOWEB SOLUTIONS — Digital, in Motion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="loader" id="loader" aria-label="Loading">
+        <div class="loader-core">
+            <div class="loader-orbit orbit-a"></div>
+            <div class="loader-orbit orbit-b"></div>
+            <div class="loader-mark">M<span>.</span></div>
+        </div>
+        <div class="loader-name">MICO<span>WEB</span></div>
+        <div class="loader-track"><i id="loadbar"></i></div><small>BUILDING SOMETHING FLUID</small>
+    </div>
+    <div class="grain"></div><canvas id="fluid-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-aura" id="cursorAura"></div>
+    <div class="site" id="site">
+        <header class="nav"><a class="brand" href="#home" aria-label="MICOWEB home"><span class="brand-icon"><img
+                        class="logo" src="logo.png" alt=""></span><span>MICOWEB<small>SOLUTIONS</small></span></a>
+            <nav id="navLinks"><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#work">Our
+                    work</a><a href="#about">About</a><a href="#contact">Contact</a></nav><a class="nav-cta magnetic"
+                href="#contact">Let's talk <b>↗</b></a><button class="menu-toggle" id="menuToggle"
+                aria-label="Open menu"><i></i><i></i></button>
+        </header>
+        <main>
+            <section class="hero section" id="home">
+                <div class="hero-copy">
+                    <div class="eyebrow"><span class="pulse"></span> DIGITAL STUDIO · SRI LANKA</div>
+                    <h1>We turn the <span class="liquid-word">next page</span> of your <br>bussiness<span
+                            class="word-dot">.</span>
+                    </h1>
+                    <p class="hero-text" data-content="hero_intro">We turn ambitious ideas into beautifully engineered
+                        websites, business systems and digital experiences that move people forward.</p>
+                    <div class="hero-actions"><a class="btn btn-primary magnetic" href="#work">Explore our work
+                            <span>↗</span></a><a class="text-link" href="#services">Discover what we do
+                            <span>↓</span></a></div>
+                    <div class="hero-meta"><span>DESIGN × ENGINEERING × MOTION</span><span>SCROLL TO EXPLORE ↓</span>
+                    </div>
+                </div>
+                <div class="hero-art" id="heroArt">
+                    <div class="art-glow"></div>
+                    <div class="orb orb-main">
+                        <div class="orb-shine"></div>
+                        <div class="orb-letter">Build.Different</div>
+                    </div>
+                    <div class="orb orb-small"></div>
+                    <div class="orbit-line line-one"></div>
+                    <div class="orbit-line line-two"></div>
+                    <div class="float-tag tag-top">Fluid by nature <span>✳</span></div>
+                    <div class="float-tag tag-bottom"><span class="tag-dot"></span> Built to move</div>
+                    <div class="art-cross cross-one">✳</div>
+                    <div class="art-cross cross-two">✳</div>
+                </div>
+            </section>
+            <section class="marquee">
+                <div class="marquee-track"><span>IDEAS INTO IMPACT</span><b>✳</b><span>DESIGN WITH
+                        PURPOSE</span><b>✳</b><span>ENGINEERED TO FLOW</span><b>✳</b><span>IDEAS INTO
+                        IMPACT</span><b>✳</b><span>DESIGN WITH PURPOSE</span><b>✳</b></div>
+            </section>
+            <section class="intro section" id="about">
+                <div class="section-label">01 / THE STUDIO</div>
+                <div class="intro-grid">
+                    <h2>Technology should work beautifully.<br><em>And feel effortless.</em></h2>
+                    <div class="intro-copy">
+                        <p data-content="about_intro">MICOWEB SOLUTIONS is a digital studio focused on creating
+                            practical technology with thoughtful design. From the first sketch to the final interaction,
+                            we bring clarity, craft and momentum to every build.</p><a class="under-link"
+                            href="#ourvision">A little more about us <span>↗</span></a>
+                    </div>
+                </div>
+                <div class="principles">
+                    <div><span>01</span><strong>Human first</strong><small>Simple experiences. Real outcomes.</small>
+                    </div>
+                    <div><span>02</span><strong>Built with care</strong><small>Purposeful details, solid
+                            foundations.</small></div>
+                    <div><span>03</span><strong>Always evolving</strong><small>Curious minds. Better
+                            possibilities.</small></div>
+                </div>
+            </section>
+            <section class="services section" id="services">
+                <div class="section-head">
+                    <div>
+                        <div class="section-label">02 / WHAT WE DO</div>
+                        <h2>Good ideas.<br><em>Well made.</em></h2>
+                    </div>
+                    <p data-content="services_intro">Digital tools that make your business clearer, faster and ready for
+                        what's next.</p>
+                </div>
+                <div class="service-list">
+                    <article class="service-row"><span class="service-no">01</span>
+                        <div class="service-icon">⌘</div>
+                        <div class="service-main">
+                            <h3>Website design & development</h3>
+                            <p>Responsive websites and online experiences designed to make a lasting first impression.
+                            </p>
+                        </div><span class="service-arrow">↗</span>
+                    </article>
+                    <article class="service-row"><span class="service-no">02</span>
+                        <div class="service-icon">▦</div>
+                        <div class="service-main">
+                            <h3>Business management systems</h3>
+                            <p>Custom dashboards and workflows that bring orders, stock and operations together.</p>
+                        </div><span class="service-arrow">↗</span>
+                    </article>
+                    <article class="service-row"><span class="service-no">03</span>
+                        <div class="service-icon">⤳</div>
+                        <div class="service-main">
+                            <h3>Automation & integrations</h3>
+                            <p>Reduce repetitive work by connecting the tools and processes your team depends on.</p>
+                        </div><span class="service-arrow">↗</span>
+                    </article>
+                    <article class="service-row"><span class="service-no">04</span>
+                        <div class="service-icon">◈</div>
+                        <div class="service-main">
+                            <h3>Cloud & digital solutions</h3>
+                            <p>Reliable, scalable foundations that help your digital operations grow with confidence.
+                            </p>
+                        </div><span class="service-arrow">↗</span>
+                    </article>
+                </div>
+            </section>
+            <section class="pricing section" id="pricing">
+                <div class="section-head">
+                    <div>
+                        <div class="section-label">03 / INVESTMENT</div>
+                        <h2>Clear options.<br><em>Room to grow.</em< /h2>
+                    </div>
+                    <p>Explore service packages and flexible solutions. Need something unique? Ask us for a custom
+                        quote.</p>
+                </div>
+                <div id="publicPricing" class="public-pricing">
+                    <div class="pricing-placeholder">Flexible packages for ambitious businesses.</div>
+                </div>
+                <div id="pricingBuilder" class="pricing-builder"></div>
+            </section>
+            <section class="work section" id="work">
+                <div class="section-head">
+                    <div>
+                        <div class="section-label">03 / SELECTED WORK</div>
+                        <h2>Made with purpose.<br><em>Made to matter.</em></h2>
+                    </div>
+                    <p data-content="work_intro">A selection of products, platforms and experiments from our digital
+                        workshop.</p>
+                </div>
+                <div class="work-grid">
+                    <a class="project project-large magnetic-card" href="#contact">
+                        <div class="project-visual visual-books">
+                            <div class="visual-window">
+                                <div class="window-top"><i></i><i></i><i></i><span>bookscorner.lk</span></div>
+                                <div class="books-layout">
+                                    <div class="books-copy"><small>LEARN · PLAY · GROW</small><b>A little world<br>of
+                                            big ideas.</b><span>Children's learning essentials</span></div>
+                                    <div class="book-stack"><i></i><i></i><i></i></div>
+                                </div>
+                            </div><span class="project-chip">E-COMMERCE</span>
+                        </div>
+                        <div class="project-info">
+                            <div>
+                                <h3>Books Corner</h3>
+                                <p>Digital storefront · E-commerce experience</p>
+                            </div><span>↗</span>
+                        </div>
+                    </a>
+                    <a class="project magnetic-card" href="#contact">
+                        <div class="project-visual visual-mico">
+                            <div class="mico-ui">
+                                <div class="mico-sidebar"><b>M.</b><i></i><i></i><i></i><i></i></div>
+                                <div class="mico-content"><small>BUSINESS OVERVIEW</small><b>Good morning.</b>
+                                    <div class="mico-stats"><i></i><i></i><i></i></div>
+                                    <div class="mico-chart">
+                                        <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                                    </div>
+                                </div>
+                            </div><span class="project-chip">BUSINESS SYSTEM</span>
+                        </div>
+                        <div class="project-info">
+                            <div>
+                                <h3>MICOMATE</h3>
+                                <p>Operations & inventory platform</p>
+                            </div><span>↗</span>
+                        </div>
+                    </a>
+                    <a class="project magnetic-card" href="#contact">
+                        <div class="project-visual visual-study">
+                            <div class="study-card"><span>FOCUS MODE</span><b>25:00</b><i></i><small>One thing at a
+                                    time.</small></div>
+                            <div class="study-spark">✳</div><span class="project-chip">PRODUCT CONCEPT</span>
+                        </div>
+                        <div class="project-info">
+                            <div>
+                                <h3>Study Planner</h3>
+                                <p>Learning productivity concept</p>
+                            </div><span>↗</span>
+                        </div>
+                    </a>
+                    <a class="project magnetic-card" href="#contact">
+                        <div class="project-visual visual-flow">
+                            <div class="flow-nodes"><i>ORDER</i><b>→</b><i>STOCK</i><b>→</b><i>DELIVERY</i></div>
+                            <div class="flow-caption">LESS MANUAL WORK.<br>MORE MOMENTUM.</div><span
+                                class="project-chip">IN DEVELOPMENT</span>
+                        </div>
+                        <div class="project-info">
+                            <div>
+                                <h3>OrderFlow</h3>
+                                <p>Order & workflow automation concept</p>
+                            </div><span>↗</span>
+                        </div>
+                    </a>
+                </div>
+                <p class="work-note">Some projects are live products; others are concepts and ongoing builds.</p>
+            </section>
+            <section class="statement section">
+                <div class="statement-mark">“</div>
+                <p>Great technology doesn't get in the way.<br>It <em>gets you moving.</em></p>
+                <div class="statement-line"></div><small>THE MICOWEB APPROACH</small>
+            </section>
+            <section class="process section">
+                <div class="section-label" id="ourvision">04 / HOW WE WORK</div>
+                <div class="process-grid">
+                    <h2>From first thought<br>to <em>real momentum.</em></h2>
+                    <div class="process-steps">
+                        <div><span>01</span>
+                            <h3>Understand</h3>
+                            <p>We start by listening, asking the right questions and defining what success looks like.
+                            </p>
+                        </div>
+                        <div><span>02</span>
+                            <h3>Shape</h3>
+                            <p>We map the experience, simplify the details and create a clear direction.</p>
+                        </div>
+                        <div><span>03</span>
+                            <h3>Build</h3>
+                            <p>We turn the plan into a responsive, reliable product with care in every interaction.</p>
+                        </div>
+                        <div><span>04</span>
+                            <h3>Improve</h3>
+                            <p>We learn, refine and help your solution keep pace as your needs grow.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="contact section" id="contact">
+                <div class="contact-glow"></div>
+                <div class="section-label">05 / START A CONVERSATION</div>
+                <h2>Have a good idea?<br><em>Let's make it move.</em></h2>
+                <p data-content="contact_intro">Tell us what you're building, fixing or dreaming about. We'd love to
+                    hear from you.</p>
+                <form id="publicInquiryForm" class="public-inquiry">
+                    <div class="inquiry-fields"><input name="customer_name" required placeholder="Your name"><input
+                            name="email" type="email" placeholder="Email address"><input name="phone" required
+                            placeholder="Phone / WhatsApp"><input name="company" placeholder="Company (optional)"><input
+                            name="service_name" placeholder="Service you are interested in"><input name="selected_plan"
+                            placeholder="Package / tier (optional)"><textarea name="requirements"
+                            placeholder="Tell us a little about your project" rows="4"></textarea></div><button
+                        class="btn btn-primary" type="submit">Send inquiry <span>↗</span></button>
+                    <p id="inquiryFeedback" class="inquiry-feedback"></p>
+                </form>
+                <div class="contact-bottom"><span>MICOWEB SOLUTIONS</span><span data-setting="tagline">INNOVATE.
+                        SIMPLIFY. GROW.</span></div>
+                <div class="contact-direct"><a data-setting-href="whatsapp" href="#contact" target="_blank"
+                        rel="noopener">WhatsApp us ↗</a><a data-setting-href="email"
+                        href="mailto:hello@micoweb.lk">Email us ↗</a><span data-setting="phone"></span></div>
+            </section>
+        </main>
+        <footer><a class="brand" href="#home"><span
+                    class="brand-icon"><img
+                        class="logo" src="logo.png" alt=""><span>.</span></span><span>MICOWEB<small>SOLUTIONS</small></span></a><span>©
+                <span id="year"></span> MICOWEB SOLUTIONS</span><a href="#home">BACK TO TOP ↑</a></footer>
+    </div>
+    <div class="touch-ripple" id="touchRipple"></div>
+    <script src="script.js"></script>
+    <script src="supabase-config.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="public.js"></script>
+
+    <script>
+        (() => {
+            const body = document.body;
+            const toggle = document.getElementById('menuToggle');
+            const nav = document.getElementById('navLinks');
+            if (!toggle || !nav) return;
+
+            // Create the backdrop in the DOM (it was missing from the supplied HTML).
+            let backdrop = document.getElementById('menuBackdrop');
+            if (!backdrop) {
+                backdrop = document.createElement('div');
+                backdrop.className = 'menu-backdrop';
+                backdrop.id = 'menuBackdrop';
+                backdrop.setAttribute('aria-hidden', 'true');
+                (document.getElementById('site') || document.body).appendChild(backdrop);
+            }
+
+            const isMobile = () => window.matchMedia('(max-width: 640px)').matches;
+            const closeMenu = () => {
+                body.classList.remove('menu-open');
+                nav.classList.remove('open');
+                toggle.setAttribute('aria-expanded', 'false');
+                toggle.setAttribute('aria-label', 'Open menu');
+            };
+            const openMenu = () => {
+                if (!isMobile()) return;
+                body.classList.add('menu-open');
+                nav.classList.add('open');
+                toggle.setAttribute('aria-expanded', 'true');
+                toggle.setAttribute('aria-label', 'Close menu');
+            };
+            toggle.type = 'button';
+            toggle.setAttribute('aria-controls', 'navLinks');
+            toggle.setAttribute('aria-expanded', 'false');
+            toggle.addEventListener('click', e => {
+                e.preventDefault();
+                body.classList.contains('menu-open') ? closeMenu() : openMenu();
+            });
+            backdrop.addEventListener('click', closeMenu);
+            nav.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+            document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
+            window.addEventListener('resize', () => { if (!isMobile()) closeMenu(); });
+        })();
+    </script>
+
+    <div class="custom-context-menu" id="customContextMenu" role="menu" aria-label="Quick navigation" hidden>
+        <div class="context-menu-heading"><span class="context-menu-dot"></span> QUICK NAVIGATION</div>
+        <a href="#home" role="menuitem"><span class="context-menu-icon">⌂</span><span>Home</span><span
+                class="context-menu-arrow">↗</span></a>
+        <a href="#services" role="menuitem"><span class="context-menu-icon">✳</span><span>Services</span><span
+                class="context-menu-arrow">↗</span></a>
+        <a href="#pricing" role="menuitem"><span class="context-menu-icon">◇</span><span>Pricing</span><span
+                class="context-menu-arrow">↗</span></a>
+        <a href="#work" role="menuitem"><span class="context-menu-icon">▧</span><span>Our work</span><span
+                class="context-menu-arrow">↗</span></a>
+        <a href="#about" role="menuitem"><span class="context-menu-icon">◎</span><span>About</span><span
+                class="context-menu-arrow">↗</span></a>
+        <a href="#contact" role="menuitem"><span class="context-menu-icon">↗</span><span>Contact</span><span
+                class="context-menu-arrow">↗</span></a>
+    </div>
+</body>
+
+</html>

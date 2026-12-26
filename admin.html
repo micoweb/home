@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <!-- Primary SEO Meta Tags -->
+    <title>MICOWEB SOLUTIONS | Professional Web Design & Development Sri Lanka</title>
+
+    <meta name="description"
+        content="MICOWEB SOLUTIONS provides professional website design, web development, business websites and modern digital solutions in Sri Lanka.">
+
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="MICOWEB SOLUTIONS">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="MICOWEB SOLUTIONS | Web Design & Development">
+    <meta property="og:description"
+        content="Professional web design, website development and digital solutions for businesses in Sri Lanka.">
+    <meta property="og:url" content="https://YOUR-DOMAIN.com/">
+    <meta property="og:site_name" content="MICOWEB SOLUTIONS">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="MICOWEB SOLUTIONS">
+    <meta name="twitter:description" content="Professional website design and development solutions in Sri Lanka.">
+
+
+    <meta charset="utf-8">
+    <meta name="theme-color" content="#0b0814">
+    <title>Admin Portal — MICOWEB SOLUTIONS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body class="admin-body">
+    <div id="loginScreen" class="login-screen">
+        <div class="login-card"><a class="admin-brand" href="index.html"><span
+                    class="brand-symbol">M<span>.</span></span><span>MICOWEB<small>SOLUTIONS · CONTROL
+                        CENTER</small></span></a>
+            <div class="login-heading"><span class="eyebrow">PRIVATE WORKSPACE</span>
+                <h1>Welcome back.</h1>
+                <p>Sign in to manage your digital studio.</p>
+            </div>
+            <form id="loginForm"><label>Email address<input id="loginEmail" type="email" autocomplete="username"
+                        required placeholder="you@company.com"></label><label>Password<input id="loginPassword"
+                        type="password" autocomplete="current-password" required
+                        placeholder="Your password"></label><button class="primary-btn full" type="submit">Sign in
+                    <span>↗</span></button>
+                <p id="loginError" class="form-error" role="alert"></p>
+            </form><a class="back-link" href="index.html">← Back to website</a>
+            <p class="login-note">Partner accounts only · Access is provisioned by the system owner.</p>
+        </div>
+    </div>
+    <div id="adminApp" class="admin-shell hidden">
+        <aside class="sidebar" id="sidebar"><a class="admin-brand" href="admin.html"><span
+                    class="brand-symbol">M<span>.</span></span><span>MICOWEB<small>CONTROL CENTER</small></span></a>
+            <div class="workspace-label">WORKSPACE</div>
+            <nav id="sideNav"><button class="nav-item active" data-view="overview"><span>▦</span> Overview</button>
+                <div class="nav-caption">MAIN WEBSITE CARDS</div><button class="nav-item"
+                    data-view="services"><span>◇</span> Services cards</button><button class="nav-item"
+                    data-view="pricing_plans"><span>▤</span> Pricing cards</button><button class="nav-item"
+                    data-view="portfolio_projects"><span>▧</span> Portfolio cards</button>
+            </nav>
+            <div class="sidebar-bottom">
+                <div class="partner-chip"><span class="avatar" id="userAvatar">P</span><span><b
+                            id="userName">Partner</b><small>Partner · Full access</small></span></div><button
+                    id="logoutBtn" class="logout-btn">↗ Sign out</button>
+            </div>
+        </aside>
+        <main class="admin-main">
+            <header class="topbar"><button class="mobile-menu" id="mobileMenu">☰</button>
+                <div><span class="top-kicker">MICOWEB SOLUTIONS / <b id="crumb">OVERVIEW</b></span>
+                    <h1 id="pageTitle">Overview</h1>
+                </div>
+                <div class="top-actions"><a href="index.html" target="_blank" class="view-site">View website ↗</a><span
+                        class="top-avatar" id="topAvatar">P</span></div>
+            </header>
+            <section id="viewRoot" class="view-root">
+                <div class="loading-state">Loading your workspace…</div>
+            </section>
+        </main>
+    </div>
+    <div id="modal" class="modal hidden">
+        <div class="modal-backdrop" data-close="1"></div>
+        <div class="modal-panel">
+            <div class="modal-head">
+                <div><span class="eyebrow">MICOWEB MANAGER</span>
+                    <h2 id="modalTitle">Add item</h2>
+                </div><button class="icon-btn" id="modalClose" aria-label="Close">×</button>
+            </div>
+            <form id="recordForm">
+                <div id="formFields" class="form-grid"></div>
+                <div class="modal-actions"><button type="button" class="secondary-btn"
+                        id="modalCancel">Cancel</button><button class="primary-btn" type="submit">Save changes
+                        <span>↗</span></button></div>
+                <p id="formError" class="form-error"></p>
+            </form>
+        </div>
+    </div>
+    <div id="toast" class="toast" role="status"></div>
+    <script src="supabase-config.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="admin.js"></script>
+</body>
+
+</html>
