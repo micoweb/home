@@ -44,7 +44,13 @@
           button.setAttribute('aria-pressed', String(active));
         });
         const grid = container.querySelector('.public-pricing-grid');
-        grid.innerHTML = visible.map((plan, index) => `<article class="public-plan ${plan.featured || index === 1 ? 'featured-plan' : ''}"><span class="plan-service">${escapeHTML(plan.tagline || (plan.featured ? 'Most popular' : (index === 0 ? 'A simple start' : 'For growing teams')))}</span><h3>${escapeHTML(plan.name)}</h3><p>${escapeHTML(plan.description || 'A flexible solution for your business.')}</p><ul>${(Array.isArray(plan.features) ? plan.features : []).map(feature => `<li>${escapeHTML(typeof feature === 'string' ? feature : feature.label || feature.name || 'Included feature')}</li>`).join('')}</ul><a href="#contact" class="plan-link" data-plan="${escapeHTML(plan.name)}" role="button">Select this plan ↗</a></article>`).join('');
+        grid.innerHTML = visible.map((plan, index) => `<article class="public-plan ${plan.featured || index === 1 ? 'featured-plan' : ''}"><span class="plan-service">${escapeHTML(plan.tagline || (plan.featured ? 'Most popular' : (index === 0 ? 'A simple start' : 'For growing teams')))}</span><h3>${escapeHTML(plan.name)}</h3><p>${escapeHTML(plan.description || 'A flexible solution for your business.')}</p><ul>${(Array.isArray(plan.features) ? plan.features : []).map(feature => `<li>${escapeHTML(typeof feature === 'string' ? feature : feature.label || feature.name || 'Included feature')}</li>`).join('')}</ul>  <div class="builder-total">
+          <span>Estimated investment</span>
+          <strong>${lkr(plan.setup_fee)}</strong>
+          <small>${Number(plan.recurring_fee || 0) > 0
+            ? `${lkr(plan.recurring_fee)} / ${escapeHTML(plan.billing_cycle || 'month')}`
+            : 'No recurring fee'}</small>
+        </div><a href="#contact" class="plan-link" data-plan="${escapeHTML(plan.name)}" role="button">Select this plan ↗</a></article>`).join('');
       };
       container.innerHTML = `<nav class="pricing-category-tabs" aria-label="Pricing categories">${categories.map((category, index) => `<button type="button" class="pricing-category-btn${index === 0 ? ' active' : ''}" data-pricing-category="${escapeHTML(category)}" aria-pressed="${index === 0 ? 'true' : 'false'}">${escapeHTML(category)}</button>`).join('')}</nav><div class="public-pricing-grid"></div>`;
       container.querySelectorAll('[data-pricing-category]').forEach(button => button.addEventListener('click', () => renderCategory(button.dataset.pricingCategory)));
@@ -57,66 +63,8 @@
     const root = $('#pricingBuilder');
     if (!root || (!publishedPlans.length && !publishedAddons.length)) return;
 
-    root.innerHTML = `
-    <div class="builder-card">
-      <div class="builder-intro">
-        <span class="section-label">BUILD YOUR PACKAGE</span>
-        <h3>Make it yours.</h3>
-        <p>Choose a plan and optional extras to estimate your investment.</p>
-      </div>
-
-      <div class="builder-controls">
-        <label>Choose a plan</label>
-
-        <div class="custom-select" id="builderCustomSelect">
-          <button type="button" class="select-trigger" aria-expanded="false">
-            <span>Select your package</span>
-            <span class="arrow">●</span>
-          </button>
-
-          <div class="select-options">
-            ${publishedPlans.map((plan, index) => `
-              <button type="button" data-value="${index}">
-                ${escapeHTML(plan.name)}
-              </button>
-            `).join('')}
-          </div>
-
-          <input type="hidden" id="builderPlan" value="">
-        </div>
-
-        <div class="builder-addons">
-          <span class="builder-label">Optional add-ons</span>
-          ${publishedAddons.length
-        ? publishedAddons.map((addon, index) => `
-                <label class="addon-option">
-                  <input type="checkbox" data-addon="${index}">
-                  <span>
-                    <b>${escapeHTML(addon.name)}</b>
-                    <small>${escapeHTML(addon.description || 'Optional extra')}</small>
-                  </span>
-                  <strong>
-                    ${lkr(addon.price)}
-                    <small>${escapeHTML(addon.billing_cycle)}</small>
-                  </strong>
-                </label>
-              `).join('')
-        : '<p class="builder-empty">No optional add-ons are currently available.</p>'
-      }
-        </div>
-
-        <div class="builder-total">
-          <span>Estimated investment</span>
-          <strong id="builderSetup">LKR 0</strong>
-          <small id="builderRecurring">Select a plan to calculate your estimate.</small>
-        </div>
-
-        <button class="btn btn-primary magnetic" id="builderContinue" type="button">
-          Continue with this selection ↗
-        </button>
-      </div>
-    </div>
-  `;
+   
+  ;
 
     const customSelect = $('#builderCustomSelect');
     const trigger = customSelect.querySelector('.select-trigger');
