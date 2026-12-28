@@ -237,6 +237,10 @@ button {
 
 }
 
+.pricing-category-btn{
+  display: flex !important;
+  flex: 0 0 auto;
+}
 
 .logo {
   width: 50px;
@@ -2059,12 +2063,15 @@ footer>a:last-child {
 
 /* Pricing category filter tabs */
 .pricing-category-tabs {
-  display: flex;
-  flex-wrap: wrap;
+ 
+ 
   gap: 10px;
   margin: 34px 0 24px;
   padding: 0 0 16px;
-  border-bottom: 1px solid var(--line, rgba(255, 255, 255, .12))
+  border-bottom: 1px solid var(--line, rgba(255, 255, 255, .12));
+
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
 }
 
 .pricing-category-btn {
@@ -3189,4 +3196,26 @@ footer {
   .floating-whatsapp i {
     font-size: 27px;
   }
+}
+
+/* FINAL FIX - Pricing buttons wrap into 2 rows */
+@media (max-width: 700px) {
+
+  #publicPricing .pricing-category-tabs {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    overflow: visible !important;
+    justify-content: flex-start !important;
+    gap: 10px !important;
+    width: 100% !important;
+  }
+
+  #publicPricing .pricing-category-btn {
+    flex: 0 1 auto !important;
+    width: auto !important;
+    white-space: nowrap !important;
+    min-height: 42px !important;
+  }
+
 }
